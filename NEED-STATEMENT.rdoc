@@ -1,0 +1,57 @@
+=  Gathering Pertinent Information
+
+
+         Gesture controlled board
+               Gesture control is the ability to recognize and interpret movements of the human body in order to interact with and control a computer system without direct physical contact.
+ Gesture controlled robot works on the principle of accelerometer which records hand movements and sends that data to the comparator which assigns proper voltage levels to the recorded movements. 
+That information is then transferred to an encoder which makes it ready for RF transmission. works on the  which assigns proper voltage levels to the recorded movements. 
+That information is then transferred to an encoder which makes it ready for RF transmission. Gesture recognition is technology that uses sensors to read and interpret hand movements as commands. 
+In the automotive industry, this capability allows drivers and passengers to interact with the vehicle — usually to control the infotainment system without touching any buttons or screens.
+ sensor is used for gesture control Gesture detection uses four directional photodiodes to sense IR energy emitted from the integrated LED, converting the measurements of reflected IR light into information about physical motion.
+     how to make Gesture Controlled Robot Using Arduino steps are .
+
+
+      Step 1: Materials Required
+             materials required are follow
+             For transmitter-
+
+Arduino Uno
+ADXL335 accelerometer
+433 MHz RF transmitter
+Breadboard
+For receiver and robot-
+
+Arduino Uno
+433 MHz RF receiver
+L293D motor driver IC
+Chassis and wheels
+2 DC motors
+Breadboard
+Of course you will also need jumper wires and 9V batteries
+
+Step 2: Assembling the Robot
+Step 3: Determining the Direction of Robot
+Step 4: Interfacing ADXL335 With Arduino
+Step 5: Interfacing RF Transmitter With Arduino
+  
+(https://user-images.githubusercontent.com/105119570/167890678-3620e5bf-de47-4771-bd64-1869a0103c22.png)
+
+(https://user-images.githubusercontent.com/105119570/167890783-9fa3080f-0cb9-4ca2-b37d-80c2b3ed79d3.png)
+
+(https://user-images.githubusercontent.com/105119570/167890945-45ec9b40-1f10-42d5-9836-9a3fa7e6fd8d.png)
+
+
+Step 7: Run the Robot
+
+
+
+YouTube reference
+
+https://youtu.be/2Rc2l9QYKBM 
+
+ 
+website referred
+
+https://www.instructables.com/circuits/
+
+
